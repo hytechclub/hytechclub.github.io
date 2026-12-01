@@ -1,5 +1,5 @@
 const show = {
-  marqueeText: "🖥️  welcome to hy-tech club  🍕  week 9  📆  december 1, 2026  🖥️  hylandtechclub.com",
+  marqueeText: "🖥️  welcome to hy-tech club  🍕  week 9  📆  december 1, 2026  🧑‍💻  final project week  🖥️  hylandtechclub.com  ✈️  paper airplane contest after dinner  ",
   everbox: `<p class="label">Wi-Fi Password</p><p class="value">684831470056</p><p class="label">Wi-Fi Network</p><p class="value">Hyland-Event</p><p class="label">Event Name</p><p class="value">Hy-Tech Club</p><p class="top">📶 📶 📶 📶 📶</p>`,
   slides: [
     {
@@ -55,6 +55,16 @@ const show = {
       backgroundColor: "lightblue",
     },
     {
+      title: "📃 PAPER AIRPLANE CONTEST ✈️",
+      subtitle: "fold your best plane | contest after dinner",
+      content: "",
+      backgroundImage: "./Assets/PaperAirplane.gif",
+      backgroundPosition: "center",
+      backgroundColor: "white",
+      textColor: "black",
+      backgroundOpacity: ".5"
+    },
+    {
       title: "🏆 STUDENT-OF-THE-MONTH 🏆",
       subtitle: "announcing after dinner",
       content: `<div style="display: flex; width: 1400px; margin: 0 auto; justify-content: center">
@@ -87,6 +97,16 @@ const show = {
       backgroundPosition: "center",
       backgroundColor: "white",
       backgroundOpacity: ".8"
+    },
+    {
+      title: "📃 PAPER AIRPLANE CONTEST ✈️",
+      subtitle: "fold your best plane | contest after dinner",
+      content: "",
+      backgroundImage: "./Assets/PaperAirplane.gif",
+      backgroundPosition: "center",
+      backgroundColor: "white",
+      textColor: "black",
+      backgroundOpacity: ".5"
     },
   ]
 };
