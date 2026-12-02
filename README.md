@@ -11,6 +11,9 @@
 # Hy-Tech Club
 Welcome to Hy-Tech Club!
 
+## END-OF-SEMESTER SURVEY
+[Click here to complete the end-of-semester survey!](https://forms.cloud.microsoft/r/RrDRag42qi)
+
 ## FINAL PROJECT SUBMISSION
 [Click here to submit your final project!](https://forms.cloud.microsoft/r/wyRZtD0FJ7)
 
