@@ -1,5 +1,5 @@
 const show = {
-  marqueeText: "🖥️  welcome to hy-tech club  🌯  week 10  📆  december 8, 2026  😭  final week",
+  marqueeText: "🖥️  welcome to hy-tech club  🌯  week 10  📆  december 8, 2026  😭  final week  🌟  showcase after dinner",
   everbox: `<p class="label">Wi-Fi Password</p><p class="value">684831470056</p><p class="label">Wi-Fi Network</p><p class="value">Hyland-Event</p><p class="label">Event Name</p><p class="value">Hy-Tech Club</p><p class="top">📶 📶 📶 📶 📶</p>`,
   slides: [
     {
@@ -56,5 +56,23 @@ const show = {
       mainImage: "Assets/SymFiles/Sign.webp",
       backgroundColor: "white"
     },
+    {
+      title: "⭐ PROJECT SHOWCASE ⭐",
+      subtitle: "students will present @ 5:30",
+      content: ``,
+      backgroundImage: "Assets/BackgroundImages/000starz.gif",
+      backgroundSize: "revert !important",
+      backgroundOpacity: ".8",
+      backgroundColor: "darkblue",
+      textColor: "white"
+    },
+    
+    {
+      title: "",
+      subtitle: "",
+      content: "",
+      backgroundImage: "Assets/BackgroundImages/stars.gif",
+      backgroundSize: "revert !important",
+    }
   ]
 };
