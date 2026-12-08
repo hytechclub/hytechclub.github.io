@@ -53,7 +53,7 @@ const show = {
       textColor: "white"
     },
     {
-      mainImage: "Assets/SymFiles/Sign.webp",
+      mainImage: "Assets/SymFiles/sign.webp",
       backgroundColor: "white"
     },
     {
